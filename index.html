@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo | Login </title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- tailwind n daisy khalamoni -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+
+    <!-- google font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- page's icon -->
+    <link rel="icon" href="./payoo-resources/assets/logo.png" type="image/x-icon">
+
+
+</head>
+<body class="min-h-screen max-w-md bg-slate-400 mx-auto">
+
+<div class="w-[200px] mx-auto pt-20">
+<img src="./payoo-resources/assets/Logo-full.png" alt="">
+</div>
+
+<!-- form -->
+ <!-- <div class="hero bg-base-200 min-h-screen"> -->
+
+    <div class="form pt-10 ">
+    <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto rounded-3xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label text-[#080808] text-[16px] font-medium">Mobile Number</label>
+
+          <input id="input-number" type="number" class="input text-[#080808] text-[12px] font-light rounded-3xl bg-[#F4F5F7]" placeholder="Enter Your Number" />
+
+          <label class="label text-[#080808] text-[16px] font-medium">4 Digit Pin</label>
+
+          <input id="input-pin" type="number" class="input text-[#080808] text-[12px] font-light rounded-3xl bg-[#F4F5F7]" placeholder="Enter 4 Digit Pin" />
+
+          <button id='btn'class="btn btn-primary rounded-full mt-4 w-[322px]">Login</button>
+        </fieldset>
+      </div>
+    </div>
+</div>
+
+
+    <script src="./script/Login.js"></script>
+</body>
+</html>
